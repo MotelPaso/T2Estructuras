@@ -2,15 +2,15 @@
 
 **Integrantes del equipo:**
 
-- Paulo Araya - ICCI -21.918.080-2
-- Diego Malebran - ICCI - 21.661.740-1
-- Benjamín Sierra - ICCI - 22.105.031-2
+- Paulo Araya - ICCI - 
+- Diego Malebran - ICCI - 
+- Benjamín Sierra - ICCI - 
 
 ---
 
 ## Descripción
 
-StreamList es una aplicación de consola escrita en C++ que simula un reproductor de música estilo streaming. Permite cargar un catálogo de canciones desde un archivo de texto y gestionar una lista de reproducción mediante la clase `ListaReproduccion` que implementa una lista doblemente enlazada. El usuario puede pausar, avanzar, retroceder, activar modo aleatorio y configurar repetición de canciones. El estado del reproductor se guarda automáticamente en un archivo de configuración, permitiendo retomar la sesión donde se dejó.
+MusicaPaso es una aplicación de consola escrita en C++ que simula un reproductor de música estilo streaming. Permite cargar un catálogo de canciones desde un archivo de texto y gestionar una lista de reproducción mediante la clase `ListaReproduccion` que implementa una lista doblemente enlazada. El usuario puede pausar, avanzar, retroceder, activar modo aleatorio y configurar repetición de canciones. El estado del reproductor se guarda automáticamente en un archivo de configuración, permitiendo retomar la sesión donde se dejó.
 
 ---
 
